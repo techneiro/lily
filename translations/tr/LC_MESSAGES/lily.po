@@ -1,0 +1,543 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Playback"
+msgstr "Oynatma"
+
+msgid "Sound"
+msgstr "Ses"
+
+msgid "Library"
+msgstr "Kitaplık"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Account"
+msgstr "Hesap"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Audio quality"
+msgstr "Ses kalitesi"
+
+msgid "Low"
+msgstr "Düşük"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "High"
+msgstr "Yüksek"
+
+msgid "Speed"
+msgstr "Hız"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Automix"
+msgstr "Otomatik miks"
+
+msgid "Crossfade"
+msgstr "Çapraz geçiş"
+
+msgid "Pause when unplugged"
+msgstr "Bağlantı kesilince duraklat"
+
+msgid "Autoplay"
+msgstr "Otomatik oynat"
+
+msgid "Output device"
+msgstr "Çıkış aygıtı"
+
+msgid "Change"
+msgstr "Değiştir"
+
+msgid "Normalise volume"
+msgstr "Ses düzeyini dengele"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Quiet"
+msgstr "Sessiz"
+
+msgid "Equaliser"
+msgstr "Ekolayzır"
+
+msgid "Adjust"
+msgstr "Ayarla"
+
+msgid "Crossfeed"
+msgstr "Kanallar arası ses geçişi"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Balance"
+msgstr "Denge"
+
+msgid "Centre"
+msgstr "Orta"
+
+msgid "Audio cache"
+msgstr "Ses önbelleği"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Local files"
+msgstr "Yerel dosyalar"
+
+msgid "Add folder"
+msgstr "Klasör ekle"
+
+msgid "Block AI music"
+msgstr "Yapay zekâ müziklerini engelle"
+
+msgid "Blocked artists"
+msgstr "Engellenen sanatçılar"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Black"
+msgstr "Siyah"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Accent colour"
+msgstr "Vurgu rengi"
+
+msgid "Close to the system tray"
+msgstr "Sistem tepsisine küçült"
+
+msgid "Albums by artist"
+msgstr "Albümleri sanatçıya göre sırala"
+
+msgid "Animated artwork"
+msgstr "Hareketli kapak görseli"
+
+msgid "Spotify Canvas"
+msgstr "Spotify Canvas"
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Sign in"
+msgstr "Giriş yap"
+
+msgid "Signed in"
+msgstr "Oturum açık"
+
+msgid "Not signed in"
+msgstr "Oturum açık değil"
+
+msgid "YouTube history"
+msgstr "YouTube geçmişi"
+
+msgid "Last.fm"
+msgstr "Last.fm"
+
+msgid "Disconnect"
+msgstr "Bağlantıyı kes"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "ListenBrainz"
+msgstr "ListenBrainz"
+
+msgid "User token"
+msgstr "Kullanıcı belirteci"
+
+msgid "ListenBrainz user token"
+msgstr "ListenBrainz kullanıcı belirteci"
+
+msgid "Discord Rich Presence"
+msgstr "Discord Zengin Durum"
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Proxy address"
+msgstr "Proxy adresi"
+
+msgid "Updates"
+msgstr "Güncellemeler"
+
+msgid "Rename playlist"
+msgstr "Oynatma listesini yeniden adlandır"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Delete playlist"
+msgstr "Oynatma listesini sil"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Save to playlist"
+msgstr "Oynatma listesine kaydet"
+
+msgid "You have no playlists of your own yet."
+msgstr "Henüz size ait bir oynatma listeniz yok."
+
+msgid "Preset"
+msgstr "Ön ayar"
+
+msgid "Sign in with Google"
+msgstr "Google ile giriş yap"
+
+msgid "Paste cookies instead"
+msgstr "Bunun yerine çerezleri yapıştır"
+
+msgid "Sign in with cookies"
+msgstr "Çerezlerle giriş yap"
+
+msgid "Finish signing in in the Google window. It closes by itself once you're signed in."
+msgstr "Google penceresinde oturum açma işlemini tamamlayın. Giriş yaptığınızda pencere otomatik olarak kapanır."
+
+msgid "Sign in with your Google account on Google's own page. Your password goes to Google only."
+msgstr "Google hesabınızla Google'ın kendi sayfasında oturum açın. Parolanız yalnızca Google'a gönderilir."
+
+msgid "Home"
+msgstr "Ana sayfa"
+
+msgid "Explore"
+msgstr "Keşfet"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgid "Your Library"
+msgstr "Kitaplığınız"
+
+msgid "Bring your library"
+msgstr "Kitaplığınızı getirin"
+
+msgid "Sign in to see your playlists, albums and listening history here."
+msgstr "Oynatma listelerinizi, albümlerinizi ve dinleme geçmişinizi görmek için giriş yapın."
+
+msgid "What do you want to play?"
+msgstr "Ne dinlemek istersiniz?"
+
+msgid "Update available"
+msgstr "Güncelleme mevcut"
+
+msgid "Later"
+msgstr "Daha sonra"
+
+msgid "Update now"
+msgstr "Şimdi güncelle"
+
+msgid "Play"
+msgstr "Oynat"
+
+msgid "Shuffle"
+msgstr "Karıştır"
+
+msgid "Copy link"
+msgstr "Bağlantıyı kopyala"
+
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+msgid "Public"
+msgstr "Herkese açık"
+
+msgid "Unlisted"
+msgstr "Listelenmemiş"
+
+msgid "Private"
+msgstr "Gizli"
+
+msgid "About 50 kbps, a third of the data of Normal. For a metered connection."
+msgstr "Yaklaşık 50 kb/sn; Normal kalitenin üçte biri kadar veri kullanır. Kotalı bağlantılar için."
+
+msgid "About 130 kbps, as YouTube Music plays without Premium."
+msgstr "YouTube Music'in Premium olmadan sunduğu yaklaşık 130 kb/sn kalite."
+
+msgid "Faster or slower, the pitch moving with it as on a record."
+msgstr "Müziği hızlandırır veya yavaşlatır; plakta olduğu gibi sesin perdesi de değişir."
+
+msgid "Fades each track into the next. Tracks of an album played in order still run straight on."
+msgstr "Parçalar arasında yumuşak geçiş yapar. Albüm parçaları sırasıyla çalarken geçiş uygulanmaz."
+
+msgid "Keeps playing similar music when the queue ends."
+msgstr "Sıra bittiğinde benzer müzikleri çalmaya devam eder."
+
+msgid "Pauses when headphones or the device playing are unplugged, rather than carrying on through another."
+msgstr "Kulaklık veya ses aygıtı çıkarıldığında çalmayı duraklatır."
+
+msgid "Plays every track as it was mastered, leaving loud ones loud and quiet ones quiet."
+msgstr "Parçaları özgün ses seviyelerinde çalar; yüksek olanlar yüksek, kısık olanlar kısık kalır."
+
+msgid "Plays every track at a similar loudness, a little quieter than Normal."
+msgstr "Tüm parçaları birbirine yakın ses seviyesinde, Normal ayarından biraz daha kısık çalar."
+
+msgid "Plays every track at a similar loudness, turning quiet ones up and loud ones down."
+msgstr "Tüm parçaların ses seviyesini birbirine yaklaştırır; kısık olanları yükseltir, yüksek olanları azaltır."
+
+msgid "For headphones: blends a little of each side into the other, as speakers do."
+msgstr "Kulaklıkta hoparlör dinleme hissi vermek için iki kanalın sesini hafifçe birbirine karıştırır."
+
+msgid "Both sides in each ear, for listening with one earbud."
+msgstr "Tek kulaklıkla dinlerken iki kanalın sesini aynı kulağa verir."
+
+msgid "Plays your own music from folders on this PC, under Local files."
+msgstr "Bu bilgisayardaki klasörlerde bulunan kendi müziklerinizi Yerel dosyalar bölümünde çalar."
+
+msgid "Plays your own music from these folders, under Local files."
+msgstr "Seçtiğiniz klasörlerdeki kendi müziklerinizi Yerel dosyalar bölümünde çalar."
+
+msgid "Experimental. Leaves out songs by artists on a community list."
+msgstr "Deneyseldir. Topluluk tarafından hazırlanan listedeki sanatçıların şarkılarını çalma listelerinin dışında tutar."
+
+msgid "Follows the artwork of the song playing."
+msgstr "Çalan şarkının kapak görselindeki renkleri kullanır."
+
+msgid "Shows what you are listening to on Discord."
+msgstr "Dinlediğiniz müziği Discord durumunuzda gösterir."
+
+msgid "Left "
+msgstr "Sol "
+
+msgid "Right "
+msgstr "Sağ "
+
+msgid "Start radio"
+msgstr "Radyoyu başlat"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "Play next"
+msgstr "Sonraki olarak çal"
+
+msgid "Add to queue"
+msgstr "Sıraya ekle"
+
+msgid "Remove download"
+msgstr "İndirmeyi kaldır"
+
+msgid "Remove from playlist"
+msgstr "Çalma listesinden kaldır"
+
+msgid "Go to artist"
+msgstr "Sanatçıya git"
+
+msgid "Go to album"
+msgstr "Albüme git"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Album"
+msgstr "Albüm"
+
+msgid "Up next"
+msgstr "Sıradaki"
+
+msgid "Lyrics"
+msgstr "Şarkı sözleri"
+
+msgid "Queue"
+msgstr "Sıra"
+
+msgid " selected"
+msgstr " seçili"
+
+msgid " song"
+msgstr " şarkı"
+
+msgid " songs"
+msgstr " şarkı"
+
+msgid "Your queue is empty"
+msgstr "Sıranız boş"
+
+msgid "Play something and it shows up here."
+msgstr "Bir şey çaldığınızda burada görünür."
+
+msgid "Remove from queue"
+msgstr "Sıradan kaldır"
+
+msgid "Turn off (end of song)"
+msgstr "Kapat (şarkı sonunda)"
+
+msgid " minutes"
+msgstr " dakika"
+
+msgid "End of song"
+msgstr "Şarkı sonunda"
+
+msgid "Remove from liked songs"
+msgstr "Beğenilenlerden kaldır"
+
+msgid "Like"
+msgstr "Beğen"
+
+msgid "Remove dislike"
+msgstr "Beğenmeyi kaldır"
+
+msgid "Dislike"
+msgstr "Beğenme"
+
+msgid "Remove rating"
+msgstr "Derecelendirmeyi kaldır"
+
+msgid "Remove "
+msgstr "Sıradan kaldır: "
+
+msgid " from queue"
+msgstr " parça"
+
+msgid "PREMIUM"
+msgstr "PREMIUM"
+
+msgid "Try again"
+msgstr "Tekrar dene"
+
+msgid "System default"
+msgstr "Sistem varsayılanı"
+
+msgid "Next: "
+msgstr "Sıradaki: "
+
+msgid "Remove from library"
+msgstr "Kitaplıktan kaldır"
+
+msgid "Save to library"
+msgstr "Kitaplığa kaydet"
+
+msgid "Subscribed"
+msgstr "Abone olundu"
+
+msgid "Subscribe"
+msgstr "Abone ol"
+
+msgid "Romanisation"
+msgstr "Latin harflerine aktarım"
+
+msgid "Translation"
+msgstr "Çeviri"
+
+msgid "Blends each track into the next as a DJ would: over a fade-out or a quiet intro, on the beat when tempos agree, one bass at a time. Tracks of an album played in order still run straight on."
+msgstr "DJ miksinde olduğu gibi her parçayı bir sonrakine bağlar: sesin azaldığı veya parçanın sakin başladığı bölümlerde, tempolar uyuştuğunda ritme göre ve bas seslerini sırayla geçirir. Albüm parçaları sırasıyla çalarken geçiş uygulanmaz."
+
+msgid "Their songs are left out of what plays unless you pick one yourself. "
+msgstr "Bu sanatçıların şarkıları, siz kendiniz seçip çalmadığınız sürece oynatma sırasına alınmaz."
+
+msgid "Block an artist from a song's or artist's menu."
+msgstr "Bir şarkının veya sanatçının menüsünden sanatçıyı engelleyin."
+
+msgid "Remove one here to unblock it."
+msgstr "Engeli kaldırmak için sanatçıyı buradan silin."
+
+msgid "Closing the window keeps the music playing, with Lily's icon in the system tray to bring it back or quit."
+msgstr "Pencereyi kapattığınızda müzik çalmaya devam eder. Lily'yi yeniden açmak veya uygulamadan çıkmak için sistem tepsisindeki simgesini kullanın."
+
+msgid "Loads all your saved albums into Library and orders them by artist, then title, rather than as YouTube Music lists them."
+msgstr "Kaydettiğiniz tüm albümleri Kitaplık bölümüne yükler ve YouTube Music'teki sıralama yerine önce sanatçıya, ardından albüm adına göre sıralar."
+
+msgid "The full player plays the song's Spotify Canvas once signed in below, or else its album's Apple Music motion cover."
+msgstr "Aşağıdan oturum açtıktan sonra tam oynatıcıda şarkının Spotify Canvas görseli, yoksa albümün Apple Music hareketli kapak görseli gösterilir."
+
+msgid "Signed in: songs with a Canvas show it."
+msgstr "Oturum açıldığında Canvas görseli bulunan şarkılarda bu görsel gösterilir."
+
+msgid "Sign in on Spotify's page."
+msgstr "Spotify sayfasından oturum açın."
+
+msgid "Each song's looping clip, where it has one, ahead of Apple Music's album covers."
+msgstr "Her şarkının varsa döngüsel video klibini, Apple Music albüm kapaklarının önceliğinde gösterir."
+
+msgid "Your library and history come from your YouTube account."
+msgstr "Kitaplığınız ve geçmişiniz YouTube hesabınızdan alınır."
+
+msgid "Sign in to see your library and history."
+msgstr "Kitaplığınızı ve geçmişinizi görmek için oturum açın."
+
+msgid "Adds songs played here to your YouTube Music history, so your recommendations and Listen again reflect them."
+msgstr "Burada çaldığınız şarkıları YouTube Music geçmişinize ekler; böylece önerileriniz ve Yeniden dinle bölümü bu dinlemeleri dikkate alır."
+
+msgid "Like and dislike buttons"
+msgstr "Beğenme ve beğenmeme düğmeleri"
+
+msgid "Shows them beside the song playing. Liking adds a song to your Liked music; disliking steers your recommendations away from it."
+msgstr "Çalan şarkının yanında beğenme ve beğenmeme düğmelerini gösterir. Beğenmek şarkıyı Beğenilen müziklere ekler; beğenmemek ise önerilerinizde benzer içeriklerin azaltılmasını sağlar."
+
+msgid "Not available in this build."
+msgstr "Bu sürümde kullanılamıyor."
+
+msgid "Allow access on the Last.fm page in your browser."
+msgstr "Tarayıcınızda açılan Last.fm sayfasından erişime izin verin."
+
+msgid "Scrobbling what you play as "
+msgstr "Çaldığınız parçalar Last.fm'de şu adla kaydediliyor: "
+
+msgid "Logs what you play to your Last.fm profile."
+msgstr "Çaldığınız parçaları Last.fm profilinize kaydeder."
+
+msgid "Checking the token."
+msgstr "Belirteç kontrol ediliyor."
+
+msgid "Logs what you play to ListenBrainz. Paste the user token from your ListenBrainz settings."
+msgstr "Çaldığınız parçaları ListenBrainz'e kaydeder. ListenBrainz ayarlarınızdan aldığınız kullanıcı belirtecini yapıştırın."
+
+msgid "Update to "
+msgstr "Şuna güncelle: "
+
+msgid "Shortcuts: Space play/pause • Ctrl+K search • Ctrl+B sidebar • Ctrl+←/→ previous/next"
+msgstr "Kısayollar: Boşluk oynat/duraklat • Ctrl+K ara • Ctrl+B kenar çubuğu • Ctrl+←/→ önceki/sonraki"
+
+msgid "This is experimental. Songs by artists on a community list of AI-generated music are left out of queues, radios and shuffles, matched by name. The list comes from a third party, not from Lily, and Lily can't check it: it may name real artists, and anyone sharing a listed artist's name is left out too. A song you pick to play still plays."
+msgstr "Bu özellik deneyseldir. Topluluk tarafından hazırlanan yapay zekâ müziği sanatçıları listesinde bulunan isimlerin şarkıları, ada göre eşleştirilerek kuyruklardan, radyolardan ve karıştırılmış çalma listelerinden çıkarılır. Liste Lily tarafından değil, üçüncü bir tarafça sağlanır ve Lily listeyi doğrulayamaz. Gerçek sanatçılar yanlışlıkla listelenmiş olabilir; listedeki bir sanatçıyla aynı adı taşıyan herkes de engellenebilir. Kendiniz seçerek çaldığınız şarkılar yine çalınır."
+
+msgid "Turn on"
+msgstr "Etkinleştir"
+
+msgid "Playing a clip in the full player uses significantly more memory: around 50 to 80 MB while one shows, as every frame is decoded video. Most of it is given back once the clip stops or the full player closes."
+msgstr "Tam oynatıcıda bir klip göstermek daha fazla bellek kullanır: klip oynarken her kare video olarak çözümlendiği için yaklaşık 50–80 MB bellek gerekir. Klip durduğunda veya tam oynatıcı kapandığında belleğin çoğu serbest bırakılır."
+
+msgid "Play "
+msgstr "Sonraki olarak çal: "
+
+msgid " next"
+msgstr " parça"
+
+msgid "Queue  •  "
+msgstr "Sıra  •  "
+
+msgid "Turn off ("
+msgstr "Kapat ("
+
+msgid " min left)"
+msgstr " dk kaldı)"
+
+msgid "Nothing playing"
+msgstr "Şu anda çalan bir şey yok"
